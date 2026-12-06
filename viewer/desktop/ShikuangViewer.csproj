@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net46</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>9.0</LangVersion>
+    <DebugType>none</DebugType>
+    <AssemblyTitle>实况照片灯箱</AssemblyTitle>
+    <Version>1.3.1</Version>
+    <Authors>Kequans</Authors>
+    <ApplicationIcon>viewer.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AntdUI">
+      <HintPath>$(Components)/AntdUI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <EmbeddedResource Include="$(Components)/AntdUI.dll" LogicalName="AntdUI.dll" />
+    <EmbeddedResource Include="$(Components)/ViewerCore.dll" LogicalName="ViewerCore.dll" />
+    <EmbeddedResource Include="../../AntdUI/LICENSE" LogicalName="AntdUI-LICENSE.txt" />
+    <EmbeddedResource Include="../../LICENSE" LogicalName="Viewer-LICENSE.txt" />
+  </ItemGroup>
+</Project>

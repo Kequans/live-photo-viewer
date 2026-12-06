@@ -1,0 +1,38 @@
+# 本地工具、私有样片与编辑器设置
+/dotnet-sdk-*.tar.gz
+/input_test/
+/.agents/
+/.aws/
+/.codex/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Windows 构建产物；单文件 EXE 作为 Release 附件分发
+/ShikuangViewer.exe
+/dist/
+[Bb]in/
+[Oo]bj/
+*.obj
+*.pdb
+*.ilk
+*.exp
+__pycache__/
+.pytest_cache/
+.coverage
+
+# 本地上游参考工程。播放器的 GPL 许可证位于根目录。
+/live-photo-box/
+
+# 保留编译所需的 AntdUI 项目、资源、许可证及上游说明
+/AntdUI/*
+!/AntdUI/LICENSE
+!/AntdUI/README.md
+!/AntdUI/src/
+/AntdUI/src/*
+!/AntdUI/src/AntdUI/
+!/AntdUI/src/logo.png

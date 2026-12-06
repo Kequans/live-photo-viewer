@@ -6,7 +6,7 @@ Open a motion photo taken on a Huawei or Honor phone and click the image to play
 
 **Windows 10 / 11 x64** · **Single-file EXE** · [GPL-3.0-only](LICENSE)
 
-![A fireworks motion photo in ShikuangViewer. The sidebar marks motion photos as LIVE and videos as MP4. The timeline shows the playback time and frame number.](assets/功能播放展示.gif)
+![A fireworks motion photo in ShikuangViewer. The sidebar marks motion photos as LIVE and videos as MP4. The timeline shows the playback time and frame number.](assets/功能播放展示_show.gif)
 
 <details>
 <summary>View the startup screen</summary>

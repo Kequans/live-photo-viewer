@@ -6,7 +6,7 @@
 
 **Windows 10 / 11 x64** · **单文件 EXE** · [GPL-3.0-only](LICENSE)
 
-![烟花实况播放演示：左侧缩略图用 LIVE 和 MP4 区分实况照片与视频，底部显示播放时间和帧号](assets/功能播放展示.gif)
+![烟花实况播放演示：左侧缩略图用 LIVE 和 MP4 区分实况照片与视频，底部显示播放时间和帧号](assets/功能播放展示_show.gif)
 
 <details>
 <summary>查看播放器启动界面</summary>

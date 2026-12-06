@@ -2,9 +2,9 @@
 
 在 Windows 上打开华为、荣耀手机拍摄的实况 JPG，点击照片就能播放其中的画面和原声。打开一张照片后，还可以用方向键翻看同一文件夹里的照片、动图和视频。
 
-**Windows 10 / 11 x64** · **单文件 EXE** · [GPLv3 许可证](LICENSE)
+**Windows 10 / 11 x64** · **单文件 EXE** · [GPL-3.0-only](LICENSE)
 
-![播放器演示：在左侧缩略图中选择实况照片，在右侧查看烟花并通过底部进度条控制播放](assets/功能播放展示.gif)
+![烟花实况播放演示：左侧缩略图用 LIVE 和 MP4 区分实况照片与视频，底部显示播放时间和帧号](assets/功能播放展示.gif)
 
 <details>
 <summary>查看播放器启动界面</summary>
@@ -79,11 +79,13 @@ Windows 桌面交互回归脚本需要脚本中指定的本地样片。准备好
 .\viewer\tests\windows-playback.ps1
 ```
 
-## 作者、致谢与许可
+## 作者与致谢
 
 - **作者** · [@Kequans](https://github.com/Kequans)
 - **live-photo-box** 提供了灯箱交互参考，以及本项目移植的华为、荣耀实况照片尾标解析实现。[上游项目](https://github.com/lengxiqwq/live-photo-box)
 - **AntdUI** 提供播放器使用的 WinForms 界面控件，采用 Apache License 2.0。[AntdUI 许可证](AntdUI/LICENSE)
 - 感谢 **Codex** 协助开发与测试。
 
-ShikuangViewer 采用 GNU General Public License v3.0 发布。[查看许可证全文](LICENSE)
+## 许可证
+
+ShikuangViewer 采用 **GNU General Public License v3.0**（`GPL-3.0-only`），其中的实况照片解析代码移植自同样采用 GPLv3 的 live-photo-box。你可以使用、修改和再分发播放器，包括商业分发。向他人分发修改版时，须按 GPLv3 授权整个衍生作品，并保留适用的版权与许可声明。分发 EXE 时，还须按第 6 条向接收者提供对应的完整源码；通过 GitHub Releases 分发时，可以在同一发布页提供与 EXE 匹配的源码及构建脚本。[项目许可证全文](LICENSE)

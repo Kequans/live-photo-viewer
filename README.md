@@ -1,5 +1,7 @@
 # 实况照片灯箱 · ShikuangViewer
 
+**简体中文** · [English](README_en.md)
+
 在 Windows 上打开华为、荣耀手机拍摄的实况 JPG，点击照片就能播放其中的画面和原声。打开一张照片后，还可以用方向键翻看同一文件夹里的照片、动图和视频。
 
 **Windows 10 / 11 x64** · **单文件 EXE** · [GPL-3.0-only](LICENSE)
